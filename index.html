@@ -69,6 +69,7 @@
   }
   .top nav a:hover{color:var(--ink); background:var(--panel)}
   .top nav a:focus-visible{outline:2px solid var(--lime); outline-offset:2px}
+  .top nav .nav-call{display:none}
   .top-tel{
     font-family:'Russo One',sans-serif; font-size:15px; text-decoration:none; white-space:nowrap;
     background:var(--lime); color:#141414; padding:12px 22px; border-radius:12px; transition:.15s;
@@ -383,7 +384,7 @@
 
   /* ===== анимации при наведении ===== */
   .btn,.top-tel,.wa-btn,.r-apply{transition:transform .25s ease, background .25s ease, border-color .25s ease, color .25s ease, box-shadow .25s ease}
-  .btn:hover,.top-tel:hover,.r-apply:hover{transform:translateY(-3px); box-shadow:0 12px 28px -10px rgba(200,245,66,.45)}
+  .btn:hover,.top-tel:hover,.r-apply:hover{transform:translateY(-3px); box-shadow:0 12px 28px -10px rgba(0,204,58,.45)}
   .punch,.fnote,.step,.g-card,.geo-feat,.rr{transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease}
   .punch:hover,.fnote:hover,.step:hover,.g-card:hover,.geo-feat:hover{transform:translateY(-6px); border-color:var(--lime); box-shadow:0 18px 44px -22px rgba(0,0,0,.75)}
   .rr:hover{transform:translateY(-4px)}
@@ -411,6 +412,7 @@
     .check-col{position:static}
     .receipt{max-width:520px}
     .calc-grid{gap:44px}
+    #galleryGrid .g-card{grid-column:span 6}
     .rr{grid-column:span 12 !important}
     .hero-banner{min-height:280px}
     .office-map iframe{height:380px}
@@ -420,10 +422,24 @@
     .hero h1{margin-left:0}
     .geo-line{overflow-wrap:anywhere}
     .punch ul{grid-template-columns:1fr}
+    .step{grid-column:span 12}
+    #galleryGrid .g-card{grid-column:span 12}
+    .hero-facts{gap:20px 24px}
+    .hf .t{max-width:130px}
+    .sub{margin-bottom:32px}
+    .faq-q{font-size:16px; padding:18px 0}
+    .faq-a p{font-size:14.5px}
+    .rr{padding-left:44px}
+    .rr::before{left:14px}
+    .wa-btn{width:100%; justify-content:center}
+    .nav-call{display:flex !important; justify-content:center; margin-top:12px;
+      background:var(--lime); color:#141414 !important; border-radius:12px;
+      font-family:'Russo One',sans-serif; font-size:15px; text-transform:uppercase}
+    .top nav{padding-bottom:14px}
     body{font-size:15.5px}
     section{padding-left:18px; padding-right:18px; padding-top:72px}
     :root{--pad:18px; --gap:24px}
-    .top-in{padding:12px 18px}
+    .top-in{padding:12px 18px; gap:14px}
     .top nav{
       display:none; position:absolute; top:100%; left:0; right:0;
       background:rgba(20,20,20,.98); border-bottom:1px solid var(--line);
@@ -466,6 +482,7 @@
       <a href="#office">Офис</a>
       <a href="#faq">Вопросы</a>
       <a href="#apply">Заявка</a>
+      <a class="nav-call" href="tel:+79000000000">Позвонить · +7 900 000-00-00</a>
     </nav>
     <a class="top-tel" href="tel:+79000000000">+7 900 000-00-00</a>
     <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">☰</button>
